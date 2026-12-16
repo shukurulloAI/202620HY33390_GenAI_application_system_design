@@ -343,7 +343,7 @@ After the first test run the case set was rebuilt as `eval/cases/v2/` (216 cases
 
 ### 8.8 The v2 test split: one run of the final system
 
-The configuration was frozen at commit `ccb3966` and run once on the 65 v2 test cases (`eval/reports/test-v2-final`). The baseline is the Phase 1 system (dense retrieval of the original question, no router, reranker, gate or validation, prompt v1) on the same cases and the same model, gemma4:12b (`eval/reports/test-v2-baseline`).
+The configuration was frozen at commit `85c4ef0` and run once on the 65 v2 test cases (`eval/reports/test-v2-final`). The baseline is the Phase 1 system (dense retrieval of the original question, no router, reranker, gate or validation, prompt v1) on the same cases and the same model, gemma4:12b (`eval/reports/test-v2-baseline`).
 
 ![Test v2: final system vs baseline](figures/test_v2_vs_baseline.png)
 

@@ -88,10 +88,10 @@ Dependencies run one way: `preprocess`, `ingest`, `eval`, `experiments` and `app
 `eval/reports/test-v2-final/`, the first one `eval/reports/test-final/`), experiments on dev in
 `experiments/results/dev_v2/<id>/summary.md` (v2 cases) and `experiments/results/dev/<id>/` (v1 cases).
 [docs/PHASE2_NOTES.md](docs/PHASE2_NOTES.md) holds the earlier developer probe results, which are
-not evaluation results. Run records written before 2026-11-09 store older commit IDs;
+not evaluation results. Some run records written before 2026-12-16 store older commit IDs;
 [docs/COMMIT_IDS.md](docs/COMMIT_IDS.md) maps them to the current ones.
 
-**Headline.** The final system (gemma4:12b, prompt v6, router v2; frozen at commit `ccb3966`)
+**Headline.** The final system (gemma4:12b, prompt v6, router v2; frozen at commit `85c4ef0`)
 was run once on the 65 v2 test cases, which were never used for tuning: 46 cases right with 6
 false answers. The Phase 1 baseline on the same cases and model got 38 right with 6 false answers.
 In a paired test neither difference is significant with 65 cases (correct p = 0.15; false answers
@@ -282,7 +282,7 @@ python -m eval.report_pdf                             # docs/REPORT.md -> docs/R
 
 `--cache` replays identical temperature-0 LLM requests (tuning only; latency is then not valid).
 
-**The test split** is refused without `--allow-test`. The final system, frozen at `ccb3966`, was
+**The test split** is refused without `--allow-test`. The final system, frozen at `85c4ef0`, was
 run once on the v2 test split; the results are in `eval/reports/test-v2-final/` and
 `eval/reports/test-v2-baseline/`:
 
